@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { LayoutDashboard, Building2, GitBranch, CalendarDays } from "lucide-react";
+import { Toaster } from "sonner";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -67,6 +68,7 @@ export default function RootLayout({
           <main className="flex-1 overflow-y-auto p-6">
             {children}
           </main>
+          <Toaster position="bottom-right" richColors closeButton />
         </div>
       </body>
     </html>
